@@ -177,6 +177,10 @@ export async function POST(request: NextRequest) {
 
     const quiz = await Quiz.create(parsed.data);
 
+    if (quizType === "partQuiz" && lessonId) {
+      await Lesson.findByIdAndUpdate(lessonId, { quizId: quiz._id });
+    }
+
     return successResponse({ quiz }, 201);
   } catch (error) {
     if ((error as { code?: number }).code === 11000) {

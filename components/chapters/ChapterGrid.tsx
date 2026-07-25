@@ -28,11 +28,7 @@ export function ChapterGrid({ subjectId, chapters, currentChapterId }: ChapterGr
             <ChapterCard
               key={chapter.id}
               chapter={chapter}
-              href={
-                chapter.firstLessonId
-                  ? `/subjects/${subjectId}/chapters/${chapter.id}/lessons/${chapter.firstLessonId}`
-                  : `/subjects/${subjectId}`
-              }
+              href={`/subjects/${subjectId}/chapters/${chapter.id}`}
               isRecommended={chapter.id === currentChapterId}
             />
           ))}
