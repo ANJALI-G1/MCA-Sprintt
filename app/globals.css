@@ -1,26 +1,164 @@
 @import "tailwindcss";
 
+/*
+ * Dark is the default theme (no attribute needed). Light is an explicit
+ * opt-in via [data-theme="light"] on <html>, set by hooks/useTheme.ts and
+ * the pre-hydration script in app/layout.tsx.
+ *
+ * Design language: layered dark surfaces (background < muted < card, each a
+ * step lighter) with border-based depth instead of heavy shadows, and a
+ * single premium amber brand hue used consistently for every interactive/
+ * brand accent (primary/secondary/accent all resolve to it). success/
+ * warning/error stay conventional green/amber/red in both themes — they
+ * carry pass/fail meaning elsewhere in the app and shouldn't be folded
+ * into the brand color.
+ *
+ * brand-10..90 are fixed-opacity tints of the one brand hue (not different
+ * hues) — used for chips/badges/icon-container backgrounds, e.g.
+ * `bg-brand-15 text-brand`. Because they're alpha-composited, the same
+ * values work correctly over both the dark and light surface colors, so
+ * they're defined once rather than per-theme.
+ */
 :root {
-  --background: #ffffff;
+  --background: #171717;
+  --foreground: #ffffff;
+
+  --card: #262626;
+  --card-foreground: #ffffff;
+
+  --muted: #1a1a1a;
+  --muted-foreground: #a3a3a3;
+
+  --primary: #F59E0B;
+  --primary-foreground: #ffffff;
+
+  --secondary: #F59E0B;
+  --secondary-foreground: #ffffff;
+
+  --accent: #F59E0B;
+  --accent-foreground: #ffffff;
+
+  --success: #22c55e;
+  --success-foreground: #ffffff;
+
+  --warning: #f59e0b;
+  --warning-foreground: #171717;
+
+  --error: #ef4444;
+  --error-foreground: #ffffff;
+
+  --border: #333333;
+  --border-subtle: #262626;
+  --border-strong: #444444;
+  --ring: #F59E0B;
+
+  --brand: #F59E0B;
+  --brand-10: rgb(245 158 11 / 0.10);
+  --brand-15: rgb(245 158 11 / 0.15);
+  --brand-20: rgb(245 158 11 / 0.20);
+  --brand-30: rgb(245 158 11 / 0.30);
+  --brand-40: rgb(245 158 11 / 0.40);
+  --brand-70: rgb(245 158 11 / 0.70);
+  --brand-80: rgb(245 158 11 / 0.80);
+  --brand-90: rgb(245 158 11 / 0.90);
+}
+
+:root[data-theme="light"] {
+  --background: #fafafa;
   --foreground: #171717;
+
+  --card: #ffffff;
+  --card-foreground: #171717;
+
+  --muted: #f5f5f5;
+  --muted-foreground: #737373;
+
+  --primary: #F59E0B;
+  --primary-foreground: #ffffff;
+
+  --secondary: #F59E0B;
+  --secondary-foreground: #ffffff;
+
+  --accent: #F59E0B;
+  --accent-foreground: #ffffff;
+
+  --border: #e5e5e5;
+  --border-subtle: #f0f0f0;
+  --border-strong: #d4d4d4;
+  --ring: #F59E0B;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-ring: var(--ring);
+
+  --color-brand: var(--brand);
+  --color-brand-10: var(--brand-10);
+  --color-brand-15: var(--brand-15);
+  --color-brand-20: var(--brand-20);
+  --color-brand-30: var(--brand-30);
+  --color-brand-40: var(--brand-40);
+  --color-brand-70: var(--brand-70);
+  --color-brand-80: var(--brand-80);
+  --color-brand-90: var(--brand-90);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Subtle one-time entrance for the Login/Signup card — pure CSS, no animation library. */
+@keyframes auth-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.auth-card-enter {
+  animation: auth-card-in 0.45s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-card-enter {
+    animation: none;
+  }
 }
