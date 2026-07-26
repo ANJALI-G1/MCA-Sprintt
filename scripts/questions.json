@@ -1,0 +1,392 @@
+[
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "After years of being unreliable, the employee decided to 'turn over a new leaf'. What does this mean?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "To start behaving in a better way." },
+{ "id": "B", "text": "To quit the job immediately." },
+{ "id": "C", "text": "To ask for a salary raise." },
+{ "id": "D", "text": "To take a long vacation." }
+],
+"correctOptionId": "A",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "'To turn over a new leaf' is an idiom meaning to start behaving in a better way or to make a fresh start."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "The news of the company's sudden closure came as a 'bolt from the blue' to the staff. How did the news arrive?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "As a long-expected result." },
+{ "id": "B", "text": "As a complete surprise." },
+{ "id": "C", "text": "As a formal internal memo." },
+{ "id": "D", "text": "As a scheduled announcement." }
+],
+"correctOptionId": "B",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "'A bolt from the blue' is an idiom used to describe a sudden and completely unexpected event."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "The detective promised to 'leave no stone unturned' in his search for the truth. What is he planning to do?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "To give up the investigation." },
+{ "id": "B", "text": "To focus only on main suspects." },
+{ "id": "C", "text": "To try every possible course of action." },
+{ "id": "D", "text": "To wait for more evidence." }
+],
+"correctOptionId": "C",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "'To leave no stone unturned' means to do everything possible to find something or to achieve a goal."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "True friends stay with you 'through thick and thin'. What does this imply about their loyalty?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "Only when life is easy." },
+{ "id": "B", "text": "In both good and bad times." },
+{ "id": "C", "text": "Only during financial success." },
+{ "id": "D", "text": "Whenever it is convenient." }
+],
+"correctOptionId": "B",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "'Through thick and thin' means to be loyal or persist despite any difficulties or changes in circumstances."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "With the semester exams approaching, many students 'burn the midnight oil'. What are they doing?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "Taking a nap." },
+{ "id": "B", "text": "Studying early in the morning." },
+{ "id": "C", "text": "Working late into the night." },
+{ "id": "D", "text": "Getting distracted by hobbies." }
+],
+"correctOptionId": "C",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "'To burn the midnight oil' means to work or study late into the night."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "He realized his colleague was just a 'fair-weather friend' when he refused to help during the crisis. What kind of friend is he?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "A loyal supporter." },
+{ "id": "B", "text": "A person who is only helpful in easy times." },
+{ "id": "C", "text": "A lifelong companion." },
+{ "id": "D", "text": "A professional mentor." }
+],
+"correctOptionId": "B",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "A 'fair-weather friend' is someone who is friendly and helpful only when things are going well."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "After twelve hours of coding, the lead developer decided to 'call it a day'. What did he do?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "He submitted the code." },
+{ "id": "B", "text": "He stopped working on something." },
+{ "id": "C", "text": "He fixed a critical bug." },
+{ "id": "D", "text": "He called his manager." }
+],
+"correctOptionId": "B",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "'To call it a day' is an idiom that means to stop what you are doing because you have finished or decided to stop for the day."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "The politician was known for his 'gift of the gab', easily winning over any audience. What is his strength?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "Ability to remain silent." },
+{ "id": "B", "text": "Talent for speaking eloquently." },
+{ "id": "C", "text": "Deep technical knowledge." },
+{ "id": "D", "text": "Skill in writing reports." }
+],
+"correctOptionId": "B",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "The 'gift of the gab' refers to the ability to speak confidently, clearly, and persuasively."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "I won't be able to attend the meeting today because I'm feeling a bit 'under the weather'. What is my condition?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "Feeling very energetic." },
+{ "id": "B", "text": "Feeling slightly ill." },
+{ "id": "C", "text": "Feeling extremely happy." },
+{ "id": "D", "text": "Feeling stressed by work." }
+],
+"correctOptionId": "B",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "To feel 'under the weather' is an idiom meaning to feel ill or not well."
+}
+},
+{
+"subjectId": "6a657c6cd57ce9b853faaebe",
+"chapterId": "6a65bfddb5e0c1d82721088e",
+"lessonId": "6a65c4507147d4f89d4b0f93",
+"usageContext": "partQuiz",
+"explanationType": "option-feedback",
+"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+"topic": "Idioms Level 1",
+"tags": [
+"idioms",
+"vocabulary",
+"level-1"
+],
+"accessTier": "free",
+"questionText": "When you identified the logic error in the code, you 'hit the nail on the head'. What did you do?",
+"media": {
+"questionImage": null,
+"optionImages": {
+"A": null,
+"B": null,
+"C": null,
+"D": null
+},
+"explanationImages": [],
+"diagramRef": null
+},
+"options": [
+{ "id": "A", "text": "You made a lucky guess." },
+{ "id": "B", "text": "You complicated the issue." },
+{ "id": "C", "text": "To describe exactly what is causing a situation." },
+{ "id": "D", "text": "You blamed someone else." }
+],
+"correctOptionId": "C",
+"marks": { "correct": 1, "incorrect": 0 },
+"explanation": {
+"type": "option-feedback",
+"correctReason": "To 'hit the nail on the head' means to describe exactly what is causing a situation or to be precisely correct."
+}
+}
+]
