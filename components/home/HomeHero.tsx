@@ -24,7 +24,7 @@ export function HomeHero({ greeting, name, overallPercentage, currentSubjectId }
           {greeting}, {name}
         </h2>
         <p className="max-w-md text-sm text-muted-foreground md:text-base">
-          Every question you solve brings you a step closer to IGDTUW. Keep going.
+          Every question you solve brings you a step closer to Your Dream College. Keep going.
         </p>
         <div className="mt-3 flex flex-col gap-3 sm:flex-row">
           <Link

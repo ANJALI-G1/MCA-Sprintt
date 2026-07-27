@@ -1,392 +1,242 @@
 [
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "After years of being unreliable, the employee decided to 'turn over a new leaf'. What does this mean?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "To start behaving in a better way." },
-{ "id": "B", "text": "To quit the job immediately." },
-{ "id": "C", "text": "To ask for a salary raise." },
-{ "id": "D", "text": "To take a long vacation." }
-],
-"correctOptionId": "A",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'To turn over a new leaf' is an idiom meaning to start behaving in a better way or to make a fresh start."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "The news of the company's sudden closure came as a 'bolt from the blue' to the staff. How did the news arrive?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "As a long-expected result." },
-{ "id": "B", "text": "As a complete surprise." },
-{ "id": "C", "text": "As a formal internal memo." },
-{ "id": "D", "text": "As a scheduled announcement." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'A bolt from the blue' is an idiom used to describe a sudden and completely unexpected event."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "The detective promised to 'leave no stone unturned' in his search for the truth. What is he planning to do?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "To give up the investigation." },
-{ "id": "B", "text": "To focus only on main suspects." },
-{ "id": "C", "text": "To try every possible course of action." },
-{ "id": "D", "text": "To wait for more evidence." }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'To leave no stone unturned' means to do everything possible to find something or to achieve a goal."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "True friends stay with you 'through thick and thin'. What does this imply about their loyalty?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "Only when life is easy." },
-{ "id": "B", "text": "In both good and bad times." },
-{ "id": "C", "text": "Only during financial success." },
-{ "id": "D", "text": "Whenever it is convenient." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'Through thick and thin' means to be loyal or persist despite any difficulties or changes in circumstances."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "With the semester exams approaching, many students 'burn the midnight oil'. What are they doing?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "Taking a nap." },
-{ "id": "B", "text": "Studying early in the morning." },
-{ "id": "C", "text": "Working late into the night." },
-{ "id": "D", "text": "Getting distracted by hobbies." }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'To burn the midnight oil' means to work or study late into the night."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "He realized his colleague was just a 'fair-weather friend' when he refused to help during the crisis. What kind of friend is he?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "A loyal supporter." },
-{ "id": "B", "text": "A person who is only helpful in easy times." },
-{ "id": "C", "text": "A lifelong companion." },
-{ "id": "D", "text": "A professional mentor." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "A 'fair-weather friend' is someone who is friendly and helpful only when things are going well."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "After twelve hours of coding, the lead developer decided to 'call it a day'. What did he do?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "He submitted the code." },
-{ "id": "B", "text": "He stopped working on something." },
-{ "id": "C", "text": "He fixed a critical bug." },
-{ "id": "D", "text": "He called his manager." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'To call it a day' is an idiom that means to stop what you are doing because you have finished or decided to stop for the day."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "The politician was known for his 'gift of the gab', easily winning over any audience. What is his strength?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "Ability to remain silent." },
-{ "id": "B", "text": "Talent for speaking eloquently." },
-{ "id": "C", "text": "Deep technical knowledge." },
-{ "id": "D", "text": "Skill in writing reports." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "The 'gift of the gab' refers to the ability to speak confidently, clearly, and persuasively."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "I won't be able to attend the meeting today because I'm feeling a bit 'under the weather'. What is my condition?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "Feeling very energetic." },
-{ "id": "B", "text": "Feeling slightly ill." },
-{ "id": "C", "text": "Feeling extremely happy." },
-{ "id": "D", "text": "Feeling stressed by work." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "To feel 'under the weather' is an idiom meaning to feel ill or not well."
-}
-},
-{
-"subjectId": "6a657c6cd57ce9b853faaebe",
-"chapterId": "6a65bfddb5e0c1d82721088e",
-"lessonId": "6a65c4507147d4f89d4b0f93",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Idioms Level 1",
-"tags": [
-"idioms",
-"vocabulary",
-"level-1"
-],
-"accessTier": "free",
-"questionText": "When you identified the logic error in the code, you 'hit the nail on the head'. What did you do?",
-"media": {
-"questionImage": null,
-"optionImages": {
-"A": null,
-"B": null,
-"C": null,
-"D": null
-},
-"explanationImages": [],
-"diagramRef": null
-},
-"options": [
-{ "id": "A", "text": "You made a lucky guess." },
-{ "id": "B", "text": "You complicated the issue." },
-{ "id": "C", "text": "To describe exactly what is causing a situation." },
-{ "id": "D", "text": "You blamed someone else." }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "To 'hit the nail on the head' means to describe exactly what is causing a situation or to be precisely correct."
-}
-}
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["instruction-formats", "stack-architecture", "0-address", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which instruction format relies implicitly on a Last-In, First-Out (LIFO) stack and contains no explicit memory address fields?",
+    "options": [
+      { "id": "A", "text": "3-Address Instruction" },
+      { "id": "B", "text": "1-Address Instruction" },
+      { "id": "C", "text": "0-Address Instruction" },
+      { "id": "D", "text": "2-Address Instruction" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "0-Address instructions operate directly on operands at the top of an implicit execution stack (PUSH/POP mechanics) without specifying explicit memory or register addresses."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "effective-address", "indirect-mode", "level-1"],
+    "accessTier": "free",
+    "questionText": "How many main memory accesses are required to fetch the operand in Indirect Addressing Mode?",
+    "options": [
+      { "id": "A", "text": "0" },
+      { "id": "B", "text": "1" },
+      { "id": "C", "text": "2" },
+      { "id": "D", "text": "3" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "Indirect addressing requires 2 memory reads: the 1st fetch retrieves the effective memory address from RAM, and the 2nd fetch retrieves the actual operand from that effective address."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "effective-address", "pc-relative", "level-1"],
+    "accessTier": "free",
+    "questionText": "What is the formula for calculating the Effective Address (EA) in PC-Relative Addressing Mode?",
+    "options": [
+      { "id": "A", "text": "EA = Base Register + Index Register" },
+      { "id": "B", "text": "EA = Contents of Program Counter (PC) + Address Field Offset" },
+      { "id": "C", "text": "EA = Memory[Address Field]" },
+      { "id": "D", "text": "EA = Accumulator Register + Instruction Address" }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In PC-Relative addressing, the effective address is evaluated by adding a signed offset to the current value of the Program Counter (EA = PC + Offset)."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["risc-cisc", "cpu-architecture", "load-store", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which design philosophy restricts memory access operations exclusively to explicit LOAD and STORE instructions?",
+    "options": [
+      { "id": "A", "text": "CISC Architecture" },
+      { "id": "B", "text": "RISC Architecture" },
+      { "id": "C", "text": "Microprogrammed Accumulator Architecture" },
+      { "id": "D", "text": "Complex Vector Architecture" }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "RISC processors utilize a strict Load/Store architecture where arithmetic/logic operations only operate on CPU registers, forcing all memory interactions through explicit LOAD/STORE commands."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "immediate-mode", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which addressing mode embeds the operand constant value directly inside the instruction byte itself?",
+    "options": [
+      { "id": "A", "text": "Direct Addressing Mode" },
+      { "id": "B", "text": "Register Indirect Addressing Mode" },
+      { "id": "C", "text": "Immediate Addressing Mode" },
+      { "id": "D", "text": "Indexed Addressing Mode" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In Immediate addressing mode, the operand is provided directly as a literal constant within the instruction field, requiring no additional memory access."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["instruction-formats", "1-address", "accumulator", "level-1"],
+    "accessTier": "free",
+    "questionText": "In a 1-Address instruction format (e.g., ADD X), which implicit CPU register holds one source operand and receives the calculated result?",
+    "options": [
+      { "id": "A", "text": "Program Counter (PC)" },
+      { "id": "B", "text": "Memory Address Register (MAR)" },
+      { "id": "C", "text": "Accumulator (ACC)" },
+      { "id": "D", "text": "Instruction Register (IR)" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "Single-address architectures rely implicitly on the Accumulator (ACC) register as both the primary source operand and the output destination."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "indexed-mode", "array-traversal", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which addressing mode is most efficient for sequentially stepping through 1D arrays or data tables in memory?",
+    "options": [
+      { "id": "A", "text": "Indexed Addressing Mode" },
+      { "id": "B", "text": "Immediate Addressing Mode" },
+      { "id": "C", "text": "Indirect Addressing Mode" },
+      { "id": "D", "text": "0-Address Mode" }
+    ],
+    "correctOptionId": "A",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "Indexed addressing computes EA = Base Address + Index Register, allowing easy array access simply by incrementing the index register."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["risc-cisc", "instruction-length", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which statement accurately describes instruction formats in RISC processors?",
+    "options": [
+      { "id": "A", "text": "They feature variable-length instruction formats to save memory space." },
+      { "id": "B", "text": "They use standardized, fixed-length instruction formats to simplify decoding." },
+      { "id": "C", "text": "They rely exclusively on microprogrammed control memory." },
+      { "id": "D", "text": "They support direct memory-to-memory arithmetic operations." }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "RISC processors utilize simple, fixed-length instruction formats (e.g., 32-bit uniform width) to accelerate hardware decoding and pipelining."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "effective-address", "register-indirect", "level-1"],
+    "accessTier": "free",
+    "questionText": "In Register Indirect Addressing Mode, what does the specified register contain?",
+    "options": [
+      { "id": "A", "text": "The final operand value itself" },
+      { "id": "B", "text": "The memory address of the target operand" },
+      { "id": "C", "text": "The status flag bits from the ALU" },
+      { "id": "D", "text": "The operation opcode" }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In Register Indirect mode, the register acts as a memory pointer storing the effective RAM address of the operand."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["instruction-formats", "2-address", "level-1"],
+    "accessTier": "free",
+    "questionText": "What happens to the destination register contents in a 2-Address instruction such as ADD R1, R2?",
+    "options": [
+      { "id": "A", "text": "R1 remains unchanged while R2 stores the calculated sum." },
+      { "id": "B", "text": "The original content of R1 is overwritten with the sum (R1 + R2)." },
+      { "id": "C", "text": "Both R1 and R2 are cleared to zero." },
+      { "id": "D", "text": "The output is pushed directly onto the system stack." }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In a 2-Address format, the destination field doubles as one of the source operands, so the computation output overwrites the destination register (R1 = R1 + R2)."
+    }
+  }
 ]
