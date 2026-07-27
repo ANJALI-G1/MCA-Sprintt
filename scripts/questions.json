@@ -1,580 +1,242 @@
 [
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What happens when an array name is passed as an argument to a function in C?",
-"options": [
-{ "id": "A", "text": "The entire array is passed by value (copied onto the stack)." },
-{ "id": "B", "text": "The array decays into a pointer to its first element." },
-{ "id": "C", "text": "Only the length of the array is passed." },
-{ "id": "D", "text": "A dynamic heap allocation is created for the function call." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "When an array name is passed to a function in C, it automatically decays into a pointer to its first element (&arr[0])."
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be the output of the following C code on a 64-bit system?",
-"options": [
-{ "id": "A", "text": "40" },
-{ "id": "B", "text": "8" },
-{ "id": "C", "text": "10" },
-{ "id": "D", "text": "4" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "Inside function parameter lists, 'int arr[10]' decays to 'int *arr'. Therefore, sizeof(arr) returns the size of the pointer (8 bytes on 64-bit systems), not the total array size."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nvoid printSize(int arr[10]) {\n    printf(\"%zu\", sizeof(arr));\n}\nint main() {\n    int arr[10];\n    printSize(arr);\n    return 0;\n}",
-"expectedOutput": "8"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will happen during the compilation and execution of this C code snippet?",
-"options": [
-{ "id": "A", "text": "Prints 2" },
-{ "id": "B", "text": "Prints 1" },
-{ "id": "C", "text": "Compile-time error" },
-{ "id": "D", "text": "Runtime segmentation fault" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "An array name is a constant pointer symbol (non-modifiable lvalue). Applying the increment operator 'arr++' results in a compile-time error."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[3] = {1, 2, 3};\n    arr++;\n    printf(\"%d\", *arr);\n    return 0;\n}",
-"expectedOutput": null
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "If 'int *p = arr;' where 'arr' starts at memory address 3000 and 'sizeof(int)' is 4 bytes, what memory address does 'p + 2' evaluate to?",
-"options": [
-{ "id": "A", "text": "3002" },
-{ "id": "B", "text": "3004" },
-{ "id": "C", "text": "3008" },
-{ "id": "D", "text": "3012" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "Pointer arithmetic scales by data type byte size: Address = Base + (2 * sizeof(int)) = 3000 + (2 * 4) = 3008."
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be the output of the following C code snippet?",
-"options": [
-{ "id": "A", "text": "1" },
-{ "id": "B", "text": "5" },
-{ "id": "C", "text": "20" },
-{ "id": "D", "text": "Compilation Error" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'&arr' is a pointer to the entire array block. '&arr + 1' advances past all 5 elements. Subtracting 'arr' from this pointer yields the element count distance, which is 5."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[5] = {10, 20, 30, 40, 50};\n    printf(\"%td\", (&arr + 1) - arr);\n    return 0;\n}",
-"expectedOutput": "5"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be printed by the following program?",
-"options": [
-{ "id": "A", "text": "20" },
-{ "id": "B", "text": "30" },
-{ "id": "C", "text": "40" },
-{ "id": "D", "text": "10" }
-],
-"correctOptionId": "A",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'p' points to arr[3] (40). The expression 'p[-2]' translates to '(p - 2)', which moves two integers back to arr[1], yielding 20."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[] = {10, 20, 30, 40, 50};\n    int *p = arr + 3;\n    printf(\"%d\", p[-2]);\n    return 0;\n}",
-"expectedOutput": "20"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What is the output of the code snippet below?",
-"options": [
-{ "id": "A", "text": "3" },
-{ "id": "B", "text": "12" },
-{ "id": "C", "text": "4" },
-{ "id": "D", "text": "15" }
-],
-"correctOptionId": "A",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "Subtracting two pointers pointing to elements of the same array gives the distance in number of elements between them (4 - 1 = 3)."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[5] = {10, 20, 30, 40, 50};\n    int *p1 = &arr[1];\n    int *p2 = &arr[4];\n    printf(\"%td\", p2 - p1);\n    return 0;\n}",
-"expectedOutput": "3"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What is the output of the C program below?",
-"options": [
-{ "id": "A", "text": "11 20" },
-{ "id": "B", "text": "20 20" },
-{ "id": "C", "text": "11 11" },
-{ "id": "D", "text": "20 11" }
-],
-"correctOptionId": "A",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'arr + 1' dereferences index 0 and adds 1 (10 + 1 = 11). '(arr + 1)' dereferences index 1 directly (20)."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[3] = {10, 20, 30};\n    printf(\"%d\" \"%d\", *arr + 1, *(arr + 1));\n    return 0;\n}",
-"expectedOutput": "11 20"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be printed when this program runs?",
-"options": [
-{ "id": "A", "text": "1 2 3" },
-{ "id": "B", "text": "2 4 6" },
-{ "id": "C", "text": "0 0 0" },
-{ "id": "D", "text": "Compilation Error" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "Since array addresses are passed to functions, modifications made inside doubleValues via pointers persist in the caller function memory."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nvoid doubleValues(int *p, int size) {\n    for(int i = 0; i < size; i++) {\n        *(p + i) = 2;\n    }\n}\nint main() {\n    int nums[3] = {1, 2, 3};\n    doubleValues(nums, 3);\n    printf(\"%d\" \"%d\" \"%d\", nums[0], nums[1], nums[2]);\n    return 0;\n}",
-"expectedOutput": "2 4 6"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What major logical flaw is present in the C function shown below?",
-"options": [
-{ "id": "A", "text": "Memory leak due to heap exhaustion." },
-{ "id": "B", "text": "Returning a pointer to local stack memory leading to undefined behavior." },
-{ "id": "C", "text": "Syntax error in returning array types." },
-{ "id": "D", "text": "Out of bounds array element indexing." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'temp' is stored in automatic local stack memory, which is destroyed upon function return. Returning its address creates a dangling pointer."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint getArray() {\n    int temp[3] = {10, 20, 30};\n    return temp;\n}\nint main() {\n    int *p = getArray();\n    return 0;\n}",
-"expectedOutput": null
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be the output of the following C program?",
-"options": [
-{ "id": "A", "text": "5 5" },
-{ "id": "B", "text": "5 15" },
-{ "id": "C", "text": "15 15" },
-{ "id": "D", "text": "15 25" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "Expression 'p++' evaluates to 'p' (5) first and then increments pointer 'p'. The subsequent printf prints the newly pointed value (15)."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[] = {5, 15, 25};\n    int p = arr;\n    printf(\"%d\", p++);\n    printf(\"%d\", p);\n    return 0;\n}",
-"expectedOutput": "5 15"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "Which declaration properly specifies an 'array of 5 integer pointers' in C?",
-"options": [
-{ "id": "A", "text": "int (ptr)[5];" },
-{ "id": "B", "text": "int ptr[5];" },
-{ "id": "C", "text": "int ptr[5];" },
-{ "id": "D", "text": "int (ptr)[5];" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'int ptr[5]' creates an array holding 5 integer pointers. Conversely, 'int (ptr)[5]' creates a pointer to an array of 5 integers."
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "When a 2D array declared as 'int matrix[3][4]' is passed to a function, what pointer type does it decay into?",
-"options": [
-{ "id": "A", "text": "int" },
-{ "id": "B", "text": "int" },
-{ "id": "C", "text": "int ()[4]" },
-{ "id": "D", "text": "int [3]" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "A 2D array decays into a pointer to its first row. Since each row contains 4 integers, the pointer type is 'int ()[4]'."
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be the output of the code snippet above?",
-"options": [
-{ "id": "A", "text": "5" },
-{ "id": "B", "text": "10" },
-{ "id": "C", "text": "15" },
-{ "id": "D", "text": "20" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'mat + 1' advances to row 1. Dereferencing once '(mat + 1)' yields base pointer of row 1. Dereferencing again '((mat + 1) + 0)' yields mat[1][0], which is 15."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int mat[2][2] = {{5, 10}, {15, 20}};\n    printf(\"%d\", ((mat + 1) + 0));\n    return 0;\n}",
-"expectedOutput": "15"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be printed by the C code snippet shown below?",
-"options": [
-{ "id": "A", "text": "10" },
-{ "id": "B", "text": "20" },
-{ "id": "C", "text": "30" },
-{ "id": "D", "text": "Compilation Error" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'const int *p' means the data pointed to cannot be modified, but the pointer 'p' itself can be incremented. Incremented 'p' points to arr[1], printing 20."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[3] = {10, 20, 30};\n    const int *p = arr;\n    p++;\n    printf(\"%d\", p);\n    return 0;\n}",
-"expectedOutput": "20"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What character will be printed by the C program below?",
-"options": [
-{ "id": "A", "text": "H" },
-{ "id": "B", "text": "e" },
-{ "id": "C", "text": "o" },
-{ "id": "D", "text": "Null Terminator" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'str' decays to 'char'. *(ptr + 4) accesses index 4 of 'Hello', which corresponds to character 'o'."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    char str[] = \"Hello\";\n    char *ptr = str;\n    printf(\"%c\", (ptr + 4));\n    return 0;\n}",
-"expectedOutput": "o"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What will be the output of this C code snippet?",
-"options": [
-{ "id": "A", "text": "100" },
-{ "id": "B", "text": "200" },
-{ "id": "C", "text": "300" },
-{ "id": "D", "text": "Compilation Error" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'p' initially points to index 1 (200). '1[p]' is equivalent to '(p + 1)', which evaluates to the value at index 2 (300)."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[] = {100, 200, 300};\n    int *p = arr + 1;\n    printf(\"%d\", 1[p]);\n    return 0;\n}",
-"expectedOutput": "300"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "What is the output of the following C code snippet?",
-"options": [
-{ "id": "A", "text": "7" },
-{ "id": "B", "text": "8" },
-{ "id": "C", "text": "14" },
-{ "id": "D", "text": "15" }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "'pp' dereferences pointer-to-pointer 'pp' twice, yielding the value of arr[0] (7). Adding 1 yields 8."
-},
-"subjectMeta": {
-"codeSnippet": {
-"language": "c",
-"code": "#include <stdio.h>\nint main() {\n    int arr[3] = {7, 14, 21};\n    int *p = arr;\n    int pp = &p;\n    printf(\"%d\", pp + 1);\n    return 0;\n}",
-"expectedOutput": "8"
-}
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "Which of the following statements regarding array names in C is FALSE?",
-"options": [
-{ "id": "A", "text": "An array name evaluates to the address of its first element in most contexts." },
-{ "id": "B", "text": "An array name can be reassigned to point to a different memory address." },
-{ "id": "C", "text": "An array name cannot be incremented using the ++ operator." },
-{ "id": "D", "text": "sizeof(arr) returns the total byte allocation size of the array." }
-],
-"correctOptionId": "B",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "An array name is an immutable pointer symbol (non-modifiable lvalue) and cannot be reassigned to a different address."
-}
-},
-{
-"subjectId": "6a647edb136458fd3d72e935",
-"chapterId": "6a66032e50adb4230287b79a",
-"lessonId": "6a66055f00f306f2aea699f2",
-"usageContext": "partQuiz",
-"explanationType": "option-feedback",
-"subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
-"topic": "Arrays Level 3",
-"tags": ["arrays", "pointers", "functions", "level-3"],
-"accessTier": "free",
-"questionText": "In function prototype declarations, which parameter forms are treated as completely identical by the C compiler?",
-"options": [
-{ "id": "A", "text": "'void fn(int *arr)' and 'void fn(int arr[])'" },
-{ "id": "B", "text": "'void fn(int *arr)' and 'void fn(int arr[10])'" },
-{ "id": "C", "text": "Both A and B" },
-{ "id": "D", "text": "Neither A nor B" }
-],
-"correctOptionId": "C",
-"marks": { "correct": 1, "incorrect": 0 },
-"explanation": {
-"type": "option-feedback",
-"correctReason": "In function parameter lists, syntax variants 'int *arr', 'int arr[]', and 'int arr[N]' all implicitly decay to 'int *arr'."
-}
-}
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["instruction-formats", "stack-architecture", "0-address", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which instruction format relies implicitly on a Last-In, First-Out (LIFO) stack and contains no explicit memory address fields?",
+    "options": [
+      { "id": "A", "text": "3-Address Instruction" },
+      { "id": "B", "text": "1-Address Instruction" },
+      { "id": "C", "text": "0-Address Instruction" },
+      { "id": "D", "text": "2-Address Instruction" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "0-Address instructions operate directly on operands at the top of an implicit execution stack (PUSH/POP mechanics) without specifying explicit memory or register addresses."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "effective-address", "indirect-mode", "level-1"],
+    "accessTier": "free",
+    "questionText": "How many main memory accesses are required to fetch the operand in Indirect Addressing Mode?",
+    "options": [
+      { "id": "A", "text": "0" },
+      { "id": "B", "text": "1" },
+      { "id": "C", "text": "2" },
+      { "id": "D", "text": "3" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "Indirect addressing requires 2 memory reads: the 1st fetch retrieves the effective memory address from RAM, and the 2nd fetch retrieves the actual operand from that effective address."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "effective-address", "pc-relative", "level-1"],
+    "accessTier": "free",
+    "questionText": "What is the formula for calculating the Effective Address (EA) in PC-Relative Addressing Mode?",
+    "options": [
+      { "id": "A", "text": "EA = Base Register + Index Register" },
+      { "id": "B", "text": "EA = Contents of Program Counter (PC) + Address Field Offset" },
+      { "id": "C", "text": "EA = Memory[Address Field]" },
+      { "id": "D", "text": "EA = Accumulator Register + Instruction Address" }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In PC-Relative addressing, the effective address is evaluated by adding a signed offset to the current value of the Program Counter (EA = PC + Offset)."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["risc-cisc", "cpu-architecture", "load-store", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which design philosophy restricts memory access operations exclusively to explicit LOAD and STORE instructions?",
+    "options": [
+      { "id": "A", "text": "CISC Architecture" },
+      { "id": "B", "text": "RISC Architecture" },
+      { "id": "C", "text": "Microprogrammed Accumulator Architecture" },
+      { "id": "D", "text": "Complex Vector Architecture" }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "RISC processors utilize a strict Load/Store architecture where arithmetic/logic operations only operate on CPU registers, forcing all memory interactions through explicit LOAD/STORE commands."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "immediate-mode", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which addressing mode embeds the operand constant value directly inside the instruction byte itself?",
+    "options": [
+      { "id": "A", "text": "Direct Addressing Mode" },
+      { "id": "B", "text": "Register Indirect Addressing Mode" },
+      { "id": "C", "text": "Immediate Addressing Mode" },
+      { "id": "D", "text": "Indexed Addressing Mode" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In Immediate addressing mode, the operand is provided directly as a literal constant within the instruction field, requiring no additional memory access."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["instruction-formats", "1-address", "accumulator", "level-1"],
+    "accessTier": "free",
+    "questionText": "In a 1-Address instruction format (e.g., ADD X), which implicit CPU register holds one source operand and receives the calculated result?",
+    "options": [
+      { "id": "A", "text": "Program Counter (PC)" },
+      { "id": "B", "text": "Memory Address Register (MAR)" },
+      { "id": "C", "text": "Accumulator (ACC)" },
+      { "id": "D", "text": "Instruction Register (IR)" }
+    ],
+    "correctOptionId": "C",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "Single-address architectures rely implicitly on the Accumulator (ACC) register as both the primary source operand and the output destination."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "indexed-mode", "array-traversal", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which addressing mode is most efficient for sequentially stepping through 1D arrays or data tables in memory?",
+    "options": [
+      { "id": "A", "text": "Indexed Addressing Mode" },
+      { "id": "B", "text": "Immediate Addressing Mode" },
+      { "id": "C", "text": "Indirect Addressing Mode" },
+      { "id": "D", "text": "0-Address Mode" }
+    ],
+    "correctOptionId": "A",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "Indexed addressing computes EA = Base Address + Index Register, allowing easy array access simply by incrementing the index register."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["risc-cisc", "instruction-length", "level-1"],
+    "accessTier": "free",
+    "questionText": "Which statement accurately describes instruction formats in RISC processors?",
+    "options": [
+      { "id": "A", "text": "They feature variable-length instruction formats to save memory space." },
+      { "id": "B", "text": "They use standardized, fixed-length instruction formats to simplify decoding." },
+      { "id": "C", "text": "They rely exclusively on microprogrammed control memory." },
+      { "id": "D", "text": "They support direct memory-to-memory arithmetic operations." }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "RISC processors utilize simple, fixed-length instruction formats (e.g., 32-bit uniform width) to accelerate hardware decoding and pipelining."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["addressing-modes", "effective-address", "register-indirect", "level-1"],
+    "accessTier": "free",
+    "questionText": "In Register Indirect Addressing Mode, what does the specified register contain?",
+    "options": [
+      { "id": "A", "text": "The final operand value itself" },
+      { "id": "B", "text": "The memory address of the target operand" },
+      { "id": "C", "text": "The status flag bits from the ALU" },
+      { "id": "D", "text": "The operation opcode" }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In Register Indirect mode, the register acts as a memory pointer storing the effective RAM address of the operand."
+    }
+  },
+  {
+    "subjectId": "6a67127750adb4230287b7a8",
+    "chapterId": "6a67196a50adb4230287b7ac",
+    "lessonId": "6a671b8c544901b37eea8fdb",
+    "usageContext": "partQuiz",
+    "explanationType": "option-feedback",
+    "subjectSchemaGroup": "TYPE_1_TECHNICAL_LANGUAGE",
+    "topic": "Instruction Formats, Addressing Modes & RISC vs. CISC",
+    "tags": ["instruction-formats", "2-address", "level-1"],
+    "accessTier": "free",
+    "questionText": "What happens to the destination register contents in a 2-Address instruction such as ADD R1, R2?",
+    "options": [
+      { "id": "A", "text": "R1 remains unchanged while R2 stores the calculated sum." },
+      { "id": "B", "text": "The original content of R1 is overwritten with the sum (R1 + R2)." },
+      { "id": "C", "text": "Both R1 and R2 are cleared to zero." },
+      { "id": "D", "text": "The output is pushed directly onto the system stack." }
+    ],
+    "correctOptionId": "B",
+    "marks": { "correct": 1, "incorrect": 0 },
+    "explanation": {
+      "type": "option-feedback",
+      "correctReason": "In a 2-Address format, the destination field doubles as one of the source operands, so the computation output overwrites the destination register (R1 = R1 + R2)."
+    }
+  }
 ]

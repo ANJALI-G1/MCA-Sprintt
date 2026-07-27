@@ -28,9 +28,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "IGDTUW MCA Prep",
+  title: "MCA-Sprintt",
   description:
-    "Structured L1–L5 lessons, real exam-style practice, and progress tracking for IGDTUW MCA aspirants.",
+    "Structured L1–L5 lessons, real exam-style practice, and progress tracking for MCA aspirants.",
+  icons: {
+    icon: "/logo.png",
+  },
 };
 
 export default function RootLayout({

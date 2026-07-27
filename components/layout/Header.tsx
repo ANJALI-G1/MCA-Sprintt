@@ -7,6 +7,7 @@ import { useTheme } from "@/hooks/useTheme";
 import { navItems } from "@/lib/navigation";
 import { LogoutButton } from "@/components/auth/LogoutButton";
 import { LogoMark, ChevronIcon, SunIcon, MoonIcon } from "@/components/layout/icons";
+import Image from "next/image";
 
 interface HeaderProps {
   isSidebarCollapsed: boolean;
@@ -28,12 +29,25 @@ export function Header({ isSidebarCollapsed, onToggleSidebar }: HeaderProps) {
 
   return (
     <header className="sticky top-0 z-40 flex h-16 items-center gap-3 border-b border-border bg-card px-4 md:px-6">
-      <div className="flex items-center gap-2">
+      {/* <div className="flex items-center gap-2">
         <LogoMark className="h-8 w-8 text-primary" />
         <span className="hidden text-sm font-semibold text-foreground sm:inline">
-          IGDTUW MCA Prep
+          MCA-Sprintt
         </span>
-      </div>
+      </div> */}
+      <div className="flex items-center gap-2">
+  <Image
+    src="/logo.png"
+    alt="MCA-Sprintt Logo"
+    width={32}
+    height={32}
+    className="h-8 w-8 object-contain"
+  />
+
+  <span className="hidden text-sm font-semibold text-foreground sm:inline">
+    MCA-Sprintt
+  </span>
+</div>
 
       <button
         type="button"

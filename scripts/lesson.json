@@ -1,50 +1,58 @@
 {
-  "chapterId": "6a66032e50adb4230287b79a",
-  "levelNumber": "L3",
+  "chapterId": "6a67196a50adb4230287b7ac",
+  "levelNumber": "L2",
   "accessTier": "free",
   "content": {
-    "studyContent": "📚 Welcome to Lesson 3: Arrays with Pointers and Functions!\n\nIn C, arrays and pointers are closely linked in syntax and execution. Understanding array decay, pointer arithmetic, and parameter passing mechanics is fundamental for efficient memory handling and function implementation.",
-    "theoryNotes": "🎯 Key Conceptual Points\n\n1. Array Name Decay:\n   • In most expressions, an array name automatically evaluates (decays) into a pointer to its first element (`&arr[0]`).\n   • Exceptions to decay: `sizeof(arr)` yields total array byte size, and `&arr` yields a pointer to the entire array block.\n\n2. Pointer Arithmetic:\n   • Incrementing a pointer `p + n` scales the addition by element byte size: Address = Base + (n * sizeof(type)).\n   • Subscript expression `arr[i]` is converted by the compiler to pointer notation `*(arr + i)`.\n\n3. Arrays as Function Parameters:\n   • Arrays cannot be passed by value to functions in C.\n   • Function parameters declared as `int arr[]` or `int arr[10]` implicitly convert to pointer parameters (`int *arr`).\n   • Inside functions, `sizeof(arr)` evaluates to pointer size (e.g., 8 bytes on 64-bit platforms), not total array byte size.\n\n4. Immutable Array Base Address:\n   • An array identifier is a constant pointer symbol. Operations like `arr++` or `arr = ptr` generate compile-time errors.",
+    "studyContent": "📚 Welcome to Lesson 2: Instruction Formats, Addressing Modes & RISC vs. CISC!\n\nMaster how CPUs format instructions, compute effective memory addresses, and balance design complexity. This lesson covers zero to three-address formats, core addressing modes, and the classical comparison between RISC and CISC architectures for MCA entrance exams.",
+    "theoryNotes": "🎯 Lesson 2 Overview\n\n1. Instruction Formats & Operands:\n   • 3-Address Instructions: Specifies two source operands and one destination operand (e.g., ADD R1, R2, R3).\n   • 2-Address Instructions: Destination acts as one of the source operands (e.g., ADD R1, R2 -> R1 = R1 + R2).\n   • 1-Address Instructions: Uses an implicit Accumulator (ACC) register (e.g., ADD X -> ACC = ACC + M[X]).\n   • 0-Address Instructions: Uses an implicit LIFO Stack architecture (e.g., ADD -> Pops top two operands, adds, pushes result).\n\n2. Addressing Modes & Effective Address (EA):\n   • Immediate: Operands are embedded directly inside the instruction (EA = None, fast).\n   • Direct / Absolute: Instruction field explicitly contains the memory address (EA = Address Field).\n   • Indirect: Instruction field points to a memory location that holds the target address (EA = M[Address Field]).\n   • Register Direct: Operand resides in a CPU register (EA = Register R).\n   • Register Indirect: CPU register holds the effective memory address (EA = [Register R]).\n   • PC-Relative: Address calculated relative to current Program Counter (EA = PC + Offset).\n   • Indexed: Address computed using a base address plus an index register offset (EA = Base + Index Register).\n\n3. RISC vs. CISC Architecture:\n   • RISC (Reduced Instruction Set Computer): Simple fixed-length instructions, single-cycle execution, hardwired control unit, relies heavily on registers (Load/Store architecture).\n   • CISC (Complex Instruction Set Computer): Variable-length instructions, multi-cycle execution, microprogrammed control unit, memory-to-memory operations supported.",
     "examples": [
       {
-        "title": "📖 Array Decay to Pointer",
-        "body": "💡 Concept: Array identifier evaluates to address of index 0.\n\n✍️ Example:\n#include <stdio.h>\nint main() {\n    int arr[3] = {10, 20, 30};\n    int *p = arr;\n    printf(\"%d\", *p); // Outputs: 10\n    return 0;\n}"
+        "title": "📖 3-Address Instruction Format",
+        "body": "💡 Meaning: An instruction format specifying 3 distinct address fields (Destination, Source 1, Source 2).\n\n✍️ Details:\n• General Form: Operation Dest, Src1, Src2 (e.g., ADD R1, R2, R3).\n• Advantage: Keeps execution statements short and clean without modifying source registers.\n• Exam Note: Requires wide instruction bit lengths to accommodate three separate address fields."
       },
       {
-        "title": "📖 Pointer Arithmetic Traversal",
-        "body": "💡 Concept: Advancing pointer by integer step offsets address by element byte size.\n\n✍️ Example:\nint arr[3] = {10, 20, 30};\nint *p = arr;\nprintf(\"%d\", *(p + 1)); // Outputs: 20"
+        "title": "📖 2-Address Instruction Format",
+        "body": "💡 Meaning: An instruction format utilizing two address fields where the destination register also serves as one of the source operands.\n\n✍️ Details:\n• General Form: Operation Dest/Src1, Src2 (e.g., MOV R1, R2 or ADD R1, R2).\n• Execution: R1 = R1 + R2 (overwrites original contents of destination register R1).\n• Exam Note: Most common format found in commercial CISC ISAs like x86."
       },
       {
-        "title": "📖 Subscript and Pointer Equivalence",
-        "body": "💡 Concept: Subscript notation arr[i] translates to *(arr + i).\n\n✍️ Example:\nint arr[2] = {5, 15};\nprintf(\"%d %d\", arr[1], *(arr + 1)); // Outputs: 15 15"
+        "title": "📖 1-Address (Accumulator) Format",
+        "body": "💡 Meaning: An instruction format utilizing a single explicit memory/register address operand while relying on an implicit Accumulator register.\n\n✍️ Details:\n• General Form: ADD X -> ACC = ACC + M[X].\n• Characteristics: Dramatically reduces instruction length because destination (ACC) is implicit."
       },
       {
-        "title": "📖 Array Parameter Conversion in Functions",
-        "body": "💡 Concept: Array argument syntax in function headers decays to pointer definition.\n\n✍️ Example:\nvoid display(int *a) {\n    printf(\"%d\", a[0]);\n}"
+        "title": "📖 0-Address (Stack) Format",
+        "body": "💡 Meaning: An instruction format specifying no explicit data addresses, relying instead on a Last-In, First-Out (LIFO) stack pointer.\n\n✍️ Details:\n• General Form: ADD (Pops top two elements from stack, computes sum, pushes result back onto stack).\n• Usage: Found in stack-based processing systems and virtual execution environments like JVM."
       },
       {
-        "title": "📖 The sizeof Parameter Behavior",
-        "body": "💡 Concept: sizeof operator on array parameter calculates pointer size, not allocated array length.\n\n✍️ Example:\nvoid test(int arr[]) {\n    printf(\"%zu\", sizeof(arr)); // Outputs size of int* (e.g., 8 bytes)\n}"
+        "title": "📖 Immediate Addressing Mode",
+        "body": "💡 Meaning: An addressing mode where the operand value itself is directly encoded inside the instruction's address field.\n\n✍️ Details:\n• Syntax Example: MOV R1, #20 (Loads constant value 20 directly into R1).\n• Memory Accesses: Zero memory reads needed to fetch the operand (ultra-fast)."
       },
       {
-        "title": "📖 In-Place Array Mutation via Pointer Arguments",
-        "body": "💡 Concept: Modifying elements using passed pointer modifies memory in caller scope.\n\n✍️ Example:\nvoid modify(int *arr) {\n    arr[0] = 99;\n}\nint main() {\n    int data[1] = {10};\n    modify(data);\n    printf(\"%d\", data[0]); // Outputs: 99\n}"
+        "title": "📖 Direct / Absolute Addressing Mode",
+        "body": "💡 Meaning: An addressing mode where the instruction explicitly specifies the exact memory address of the operand.\n\n✍️ Details:\n• Effective Address: EA = Address Field (A).\n• Memory Accesses: Requires exactly 1 main memory access to fetch the target operand."
       },
       {
-        "title": "📖 Array Pointer vs Base Element Pointer",
-        "body": "💡 Concept: arr yields int*, while &arr yields pointer to full array int(*)[N].\n\n✍️ Example:\nint arr[5];\nint (*p)[5] = &arr; // p points to full array of 5 integers"
+        "title": "📖 Indirect Addressing Mode",
+        "body": "💡 Meaning: An addressing mode where the instruction's address field holds a pointer memory location that contains the true target address.\n\n✍️ Details:\n• Effective Address: EA = M[A].\n• Memory Accesses: Requires 2 main memory reads (1st to fetch effective address, 2nd to fetch operand)."
       },
       {
-        "title": "📖 Non-Modifiable Lvalue Property",
-        "body": "💡 Concept: Array name address cannot be reassigned.\n\n✍️ Example:\nint a[2], b[2];\n// a = b; // Compile-time error: assignment to expression with array type"
+        "title": "📖 Register Direct & Register Indirect Modes",
+        "body": "💡 Meaning: Modes utilizing internal CPU registers either as the direct operand container or as memory pointers.\n\n✍️ Details:\n• Register Direct: Operand resides in Register R (EA = R, 0 memory accesses).\n• Register Indirect: Register R contains memory address of operand (EA = [R], 1 memory access)."
       },
       {
-        "title": "📖 Pointer Loop Iteration",
-        "body": "💡 Concept: Iterating over contiguous memory using pointer increment.\n\n✍️ Example:\nint arr[3] = {1, 2, 3};\nfor(int *p = arr; p < arr + 3; p++) {\n    printf(\"%d \", *p);\n}"
+        "title": "📖 PC-Relative Addressing Mode",
+        "body": "💡 Meaning: An address computation technique where a signed offset is added to the current Program Counter value.\n\n✍️ Details:\n• Effective Address: EA = PC + Address Field (Offset).\n• Exam Usage: Commonly used in conditional BRANCH and JUMP instructions to make code position-independent."
       },
       {
-        "title": "📖 Array of Pointers",
-        "body": "💡 Concept: Storing multiple variable addresses inside single array structure.\n\n✍️ Example:\nint x = 5, y = 10;\nint *ptrArr[2] = {&x, &y};\nprintf(\"%d\", *ptrArr[1]); // Outputs: 10"
+        "title": "📖 Indexed Addressing Mode",
+        "body": "💡 Meaning: An addressing mode where a fixed base address is added to the contents of a designated Index Register.\n\n✍️ Details:\n• Effective Address: EA = Base Address + Index Register (XR).\n• Exam Usage: Extremely efficient for stepping sequentially through arrays or data tables."
+      },
+      {
+        "title": "📖 RISC Architecture Characteristics",
+        "body": "💡 Meaning: Reduced Instruction Set Computer design philosophy emphasizing simple, uniform instructions for ultra-fast execution.\n\n✍️ Details:\n• Design Principles: Fixed-length instructions, Load/Store architecture (only LOAD/STORE access RAM), hardwired CU, large register file.\n• Key Advantage: Enables streamlined single-cycle execution and easy pipelining."
+      },
+      {
+        "title": "📖 CISC Architecture Characteristics",
+        "body": "💡 Meaning: Complex Instruction Set Computer design philosophy emphasizing rich, multi-functional instructions to reduce total program code size.\n\n✍️ Details:\n• Design Principles: Variable-length instructions, memory-to-memory arithmetic allowed, microprogrammed CU, fewer general-purpose registers.\n• Key Advantage: High code density; compiler writes fewer overall instructions."
       }
     ]
   },
