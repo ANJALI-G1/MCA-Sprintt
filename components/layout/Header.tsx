@@ -35,13 +35,13 @@ export function Header({ isSidebarCollapsed, onToggleSidebar }: HeaderProps) {
           MCA-Sprintt
         </span>
       </div> */}
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-2 rounded-2xl">
   <Image
     src="/logo.png"
     alt="MCA-Sprintt Logo"
     width={32}
     height={32}
-    className="h-8 w-8 object-contain"
+    className="h-8 w-8 object-contain rounded-md rounded-4xl"
   />
 
   <span className="hidden text-sm font-semibold text-foreground sm:inline">

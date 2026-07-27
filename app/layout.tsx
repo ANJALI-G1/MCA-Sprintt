@@ -28,11 +28,46 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MCA-Sprintt",
+  title: {
+    default: "MCA Sprintt - Master MCA Entrance Exam Preparation",
+    template: "%s | MCA Sprintt",
+  },
   description:
-    "Structured L1–L5 lessons, real exam-style practice, and progress tracking for MCA aspirants.",
-  icons: {
-    icon: "/logo.png",
+    "Prepare for MCA entrance exams with structured lessons, practice questions, mock tests, and progress tracking.",
+  keywords: [
+    "MCA preparation",
+    "MCA entrance exam",
+    "NIMCET preparation",
+    "IGDTUW",
+    "IGDTUW MCA",
+    "CUET PG",
+    "Computer Science",
+    "Aspire",
+    "Maarula",
+    "MCA",
+    "MCA-mock-tests",
+    "MCA practice questions",
+    "computer science aptitude",
+  ],
+  authors: [{ name: "MCA-Sprintt" }],
+  creator: "MCA-Sprintt",
+  metadataBase: new URL("https://your-domain.com"),
+  openGraph: {
+    title: "MCA Prep - MCA Entrance Exam Preparation",
+    description:
+      "Learn MCA concepts with structured lessons and exam-style practice.",
+    url: "https://your-domain.com",
+    siteName: "MCA Prep",
+    images: [
+      {
+        url: "/logo.png",
+        width: 512,
+        height: 512,
+        alt: "MCA Prep Logo",
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
   },
 };
 
