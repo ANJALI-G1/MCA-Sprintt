@@ -31,7 +31,7 @@ export function GuestHomeView() {
           className="pointer-events-none absolute left-1/2 top-0 h-56 w-56 -translate-x-1/2 rounded-full bg-brand/10 blur-3xl"
         />
         <span className="relative rounded-full bg-brand-15 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-brand">
-          IGDTUW MCA Prep
+          MCA-Sprintt
         </span>
         <h1 className="relative text-2xl font-semibold text-foreground md:text-3xl">
           Welcome — start learning right away.
